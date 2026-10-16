@@ -69,9 +69,9 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 1,
-                                    "outlettype": [ "mailto:<removed>?subject=MyoM1" ],
+                                    "outlettype": [ "https://francescodimaggio.nl/" ],
                                     "patching_rect": [ 24.0, 81.0, 326.0, 23.0 ],
-                                    "text": "t mailto:<removed>?subject=MyoM1"
+                                    "text": "t https://francescodimaggio.nl/"
                                 }
                             },
                             {
